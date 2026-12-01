@@ -194,10 +194,10 @@ nav.site-nav a.nav-link.active { color: var(--accent); }
 .lbl-blog          { top: 35%; left: 9%; width: 24%; height: 4%; }
 
 .hs-habilidades    { top: 14%; left: 68.85%; width: 23%; height: 21%; }
-.lbl-habilidades   { top: 35%; left: 70%; width: 20%; height: 4%; }
+.lbl-habilidades   { top: 35%; left: 70%; width: 20%; height: 4%; font-size: clamp(0.32rem, 1vw, 0.95rem); }
 
 .hs-investigacion  { top: 41%; left: 10%; width: 23%; height: 21%; }
-.lbl-investigacion { top: 61.45%; left: 9.65%; width: 23%; height: 4%; font-size: clamp(0.35rem, 1.1vw, 0.65rem); }
+.lbl-investigacion { top: 61.45%; left: 9.65%; width: 23%; height: 4%; font-size: clamp(0.32rem, 1vw, 0.95rem); }
 
 .hs-proyectos      { top: 41%; left: 68.85%; width: 23%; height: 21%; }
 .lbl-proyectos     { top: 61.75%; left: 68.5%; width: 23%; height: 4%; }
@@ -208,9 +208,7 @@ nav.site-nav a.nav-link.active { color: var(--accent); }
 .hs-sobremi        { top: 67%; left: 69%; width: 23%; height: 21%; }
 .lbl-sobremi       { top: 87%; left: 68%; width: 24%; height: 4%; font-size: clamp(0.35rem, 1.3vw, 0.85rem); }
 
-.hs-home           { top: 44%; left: 40%; width: 20%; height: 45%; }
-
-.hs-casa           { top: 90%; left: 35%; width: 36%; height: 8%; }
+.hs-casa           { top: 86.8%; left: 45.2%; width: 10.4%; height: 5.7%; }
 .lbl-casa          { top: 85.5%; left: 32.25%; width: 36.5%; height: 8%; font-size: clamp(0.35rem, 1.3vw, 0.85rem); line-height: 1.1; }
 
 /* Coordenadas en % — modo noche, SOLO para lo que se corra respecto al día.
@@ -228,9 +226,8 @@ nav.site-nav a.nav-link.active { color: var(--accent); }
 /* [data-theme="dark"] .hs-voluntariado   { top: ...; left: ...; } */
 [data-theme="dark"] .lbl-sobremi       { top: 88.05%; left: 68.75%; }
 /* [data-theme="dark"] .hs-sobremi        { top: ...; left: ...; } */
-/* [data-theme="dark"] .hs-home           { top: ...; left: ...; } */
 [data-theme="dark"] .lbl-casa          { top: 86.5%; left: 33.45%; font-size: clamp(0.55rem, 1.2vw, 0.75rem); }
-/* [data-theme="dark"] .hs-casa           { top: ...; left: ...; } */
+[data-theme="dark"] .hs-casa           { top: 88.4%; left: 46.8%; width: 9.8%; height: 4.4%; }
 
 /* Tamaño de letra de las placas — SOLO celular (en web no cambia nada).
    Van en vw para que se encojan junto con la casa. Súbelos o bájalos a gusto. */
@@ -238,7 +235,7 @@ nav.site-nav a.nav-link.active { color: var(--accent); }
   .lbl-habilidades,
   .lbl-proyectos,
   .lbl-sobremi       { font-size: 1.15vw; }
-  .lbl-investigacion { font-size: 0.85vw; }
+  .lbl-investigacion { font-size: 1.15vw; }
   /* Nombre en dos líneas: que entre en la placa también en modo noche */
   .lbl-casa,
   [data-theme="dark"] .lbl-casa { font-size: 1.4vw; }

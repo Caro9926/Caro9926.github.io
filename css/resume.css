@@ -76,6 +76,8 @@ body.has-backdrop { background: transparent; }
    con el mismo aspecto de día o de noche — por eso el texto interno
    usa colores fijos (#3a3222 / #6b7353), no var(--ink)/var(--muted). */
 .frame-card {
+  display: flex;
+  flex-direction: column;
   background: #5b4636;
   padding: 10px;
   border-radius: 3px;
@@ -112,6 +114,7 @@ body.has-backdrop { background: transparent; }
    Catálogo completo: https://icons.getbootstrap.com/ */
 
 .frame-caption {
+  flex: 1; /* llena toda la tarjeta: sin franja marrón en las cortas */
   background: #fdf8ee;
   padding: 1.1rem 1.1rem 1.3rem;
 }
