@@ -197,7 +197,8 @@ nav.site-nav a.nav-link.active { color: var(--accent); }
 .lbl-habilidades   { top: 35%; left: 70%; width: 20%; height: 4%; font-size: clamp(0.32rem, 1vw, 0.95rem); }
 
 .hs-investigacion  { top: 41%; left: 10%; width: 23%; height: 21%; }
-.lbl-investigacion { top: 61.45%; left: 9.65%; width: 23%; height: 4%; font-size: clamp(0.32rem, 1vw, 0.95rem); }
+.lbl-investigacion { top: 61.45%; left: 9.65%; width: 23%; height: 4%; }
+[lang="en"] .lbl-investigacion { font-size: clamp(0.32rem, 1.15vw, 0.95rem); } /* "Research" es más larga que "Estudio" */
 
 .hs-proyectos      { top: 41%; left: 68.85%; width: 23%; height: 21%; }
 .lbl-proyectos     { top: 61.75%; left: 68.5%; width: 23%; height: 4%; }
@@ -235,7 +236,8 @@ nav.site-nav a.nav-link.active { color: var(--accent); }
   .lbl-habilidades,
   .lbl-proyectos,
   .lbl-sobremi       { font-size: 1.15vw; }
-  .lbl-investigacion { font-size: 1.15vw; }
+  .lbl-investigacion { font-size: 1.4vw; }
+  [lang="en"] .lbl-investigacion { font-size: 1.15vw; }
   /* Nombre en dos líneas: que entre en la placa también en modo noche */
   .lbl-casa,
   [data-theme="dark"] .lbl-casa { font-size: 1.4vw; }
